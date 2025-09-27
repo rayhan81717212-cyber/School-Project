@@ -1,0 +1,78 @@
+/* =============
+Navbar CSS
+==============*/
+
+.crossBtn{
+    cursor: pointer;
+}
+
+@media (max-width: 1199.98px) {
+  .layout-overlay {
+    background-color: rgba(0, 0, 0, 0.5) !important;
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+    z-index: 1090 !important; 
+    transition: 0.5s !important;
+    
+  }
+}
+
+
+/* 
+================
+custom Navbar
+===============
+*/
+
+.menu-item {
+  list-style: none;
+   transition: 0.5s !important;
+}
+
+.menu-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: 0.5s !important;
+  text-decoration: none;
+  color: #333;
+}
+
+.menu-link:hover {
+  background: #f2f2f2;
+   transition: 0.5s !important;
+}
+
+.menu-sub {
+  list-style: none;
+  padding-left: 20px;
+  margin: 0;
+  border-left: 2px solid #ddd;
+  max-height: 0;           
+  overflow: hidden;       
+  opacity: 0;              
+  transition: 0.5s ease;
+  
+}
+.menu-item.open .menu-sub {
+  max-height: 500px;       
+  opacity: 1;              
+}
+.menu-sub .menu-link {
+  padding: 8px 12px;
+  font-size: 14px;
+  color: #555;
+   transition: 0.5s !important;
+}
+
+.menu-sub .menu-link:hover {
+  background: #eaeaea;
+  color: #111;
+   transition: 0.5s !important;
+}
